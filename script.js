@@ -1,4 +1,3 @@
-
 const form = document.getElementById("transaction-form");
 const list = document.getElementById("transaction-list");
 
